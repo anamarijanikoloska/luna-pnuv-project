@@ -1,0 +1,345 @@
+:root {
+    --night:#12132e;
+    --night-2: #1d1f4a;
+    --moon:#f2efff;
+    --twilight:#8e7cff;
+    --mist:#aba6d9;
+}
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    background-color: var(--night);
+    color: var(--moon);
+    font-family: 'Space Grotesk' , sans-serif;
+    overflow-x: hidden;
+}
+.wrap {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 28px 0;
+}
+.brand{
+    display: flex;
+    align-items: center;
+    gap:10px;
+}
+.brand-mark{
+    width:26px;
+    height:26px;
+    border-radius: 50%;
+    background-color: var(--twilight);
+    display:inline-block;
+}
+h1, h2, h3 {
+    font-family: 'Fraunces' , serif;
+    font-weight: 500;
+    margin: 0 0 0.4em 0;
+}
+.hero h1{
+    font-size:2.8rem;
+    line-height:1.1;
+    max-width:15ch;
+}
+.hero p{
+    color: var(--mist);
+    max-width: 46ch;
+    font-size:1.02rem;
+}
+.eyebrow {
+    font-size: 0.75rem;
+    letter-spacing:0.14em;
+    text-transform: uppercase;
+    color: var(--mist);
+}
+.hero {
+    display: grid;
+    grid-template-columns:1.1fr 0.9fr;
+    gap:40px;
+    align-items: center;
+    padding: 32px 0;
+}
+.hero-visual {
+    display:flex;
+    justify-content: center;
+}
+.moon-circle{
+    width:160px;
+    height:160px;
+    border-radius: 50%;
+    background:radial-gradient(circle at 35% 30%, #ffffff, var(--moon) 40%, var(--twilight) 100%);
+    box-shadow: 0 0 40px rgba(142, 124, 255, 0.5);
+}
+@media (max-width: 780px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .tips-grid {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+        max-width: 100%;
+    }
+    .hero p {
+        max-width: 100%;
+    }
+}
+.form-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+    align-items: stretch;
+    padding: 20px 0 40px;
+}
+.card {
+    background:linear-gradient(180deg, #1d1f4a, #262a63);
+    border: 1px solid rgba(142, 124, 255, 0.18);
+    border-radius: 18px;
+    padding: 26px;
+    max-width:480px;
+}
+.card h2{
+    font-size: 1.35rem;
+    margin-top: 4px;
+}
+.field{
+    margin-bottom:22px;
+}
+.field label{
+    display: block;
+    font-size: 0.85rem;
+    color: var(--mist);
+    margin-bottom: 8px;
+}
+input[type="range"] {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 6px;
+    border-radius: 3px;
+    background-color: var(--night);
+    outline: none;
+}
+input[type="range"]::-webkit-slider-thumb{
+    -webkit-appearance: none;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--moon);
+    box-shadow: 0 0 0 4px rgba(142, 124, 255, 0.35);
+    cursor: pointer;
+}
+.mood-row {
+    display: flex;
+    gap: 8px;
+}
+.mood-btn {
+    flex: 1;
+    padding: 10px 0;
+    border-radius:10px;
+    border:1px solid rgba(171, 166, 217, 0.25);
+    background: transparent;
+    color: var(--moon);
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: border-color 0.2s, background 0.2s;
+}
+.mood-btn:hover {
+    border-color: var(--twilight);
+}
+.mood-btn:active {
+    background: rgba(142, 124, 255, 0.22);
+    border-color: var(--twilight);
+}
+.primary {
+    width: 100%;
+    padding: 13px 0;
+    margin-top: 6px;
+    border: none;
+    border-radius: 12px;
+    background:linear-gradient(135deg, var(--twilight), #6f5fe0);
+    color: #ffffff;
+    font-family: 'Space Grotesk' , sans-serif;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+.primary:hover {
+    filter: brightness(1.08);
+}
+.tips-section {
+    padding: 20px 0 50px;
+}
+.tips-section h2 {
+    font-size: 1.35rem;
+    margin-top: 4px;
+    margin-bottom: 22px;
+}
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px
+}
+.tip {
+    background: var(--night-2, #1d1f4a);
+    border: 1px solid rgba(142, 124, 255, 0.15);
+    border-radius: 14px;
+    padding: 28px 24px;
+}
+.tip-icon{
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    display: block;
+}
+.tip h3{
+    font-size: 1rem;
+    margin-bottom: 6px;
+}
+.tip p{
+    color: var(--mist);
+    font-size:0.85rem;
+    margin:0;
+}
+footer {
+    padding: 32px 0 50px;
+    margin-top: 30px;
+    border-top: 1px solid rgba(171, 166, 217, 0.15);
+    text-align: center;
+}
+
+.footer-title {
+    color: var(--moon);
+    font-size: 0.88rem;
+    font-weight: 600;
+    margin: 0 0 8px 0;
+}
+
+.footer-sub {
+    color: var(--mist);
+    font-size: 0.78rem;
+    margin: 0;
+}
+.week-overview {
+    background: linear-gradient(160deg, rgba(142, 124, 255, 0.15), rgba(255, 180, 84, 0.08));
+    border: 1px solid rgba(142, 124, 255, 0.2);
+    border-radius: 18px;
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+}
+
+.week-overview h3 {
+    font-size: 1.15rem;
+    margin-top: 4px;
+    margin-bottom: 18px;
+}
+
+.week-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+}
+.week-tip {
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px solid rgba(171, 166, 217, 0.15);
+    font-size: 0.82rem;
+    color: var(--mist);
+    line-height: 1.5;
+}
+.day-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    background: rgba(18, 19, 46, 0.4);
+    border-radius: 10px;
+    padding: 10px 4px;
+}
+
+.day-label {
+    font-size: 0.7rem;
+    color: var(--mist);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.day-mood {
+    font-size: 1.1rem;
+}
+
+.day-sleep {
+    font-size: 0.72rem;
+    color: var(--moon);
+    font-weight: 600;
+}
+
+.day-card.is-today {
+    background: rgba(142, 124, 255, 0.25);
+    outline: 2px solid var(--twilight);
+}
+.field-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 8px;
+}
+
+.field-header label {
+    margin-bottom: 0;
+}
+
+.field-value {
+    color: var(--moon);
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+.week-insight {
+    color: var(--mist);
+    font-size: 0.88rem;
+    line-height: 1.5;
+    margin: 0 0 18px 0;
+}
+.week-progress {
+    margin-top: 24px;
+}
+
+.progress-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    color: var(--mist);
+    margin-bottom: 8px;
+}
+
+.progress-track {
+    width: 100%;
+    height: 8px;
+    background: rgba(171, 166, 217, 0.15);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, var(--twilight), var(--glow, #ffb454));
+    border-radius: 4px;
+    transition: width 0.4s ease;
+}

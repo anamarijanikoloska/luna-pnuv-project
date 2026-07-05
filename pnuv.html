@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Луна — баланс меѓу екран и сон</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header>
+   <div class="brand">
+  <span class="brand-mark"></span>
+  <span class="brand-name">Луна</span>
+   </div>
+  <span class="eyebrow">Дигитална благосостојба</span>
+</header>
+
+<main>
+    <section class="hero">
+
+        <div class="hero-text">
+            <span class="eyebrow">Инспирирано од HBSC студијата</span>
+            <h1>Сонот и екранот растат во иста ноќ.</h1>
+            <p>Луна е едноставен дневник со кој следиш колку спиеш и&nbsp;колку&nbsp;време поминуваш на телефон пред спиење.</p>
+        </div>
+
+        <div class="hero-visual">
+            <div class="moon-circle"></div>
+        </div>
+
+    </section>
+
+    <section class="form-section">
+
+        <div class="card">
+            <span class="eyebrow">Денес</span>
+            <h2>Внеси ги твоите навики</h2>
+
+            <div class="field">
+                <div class="field-header">
+                    <label for="sleepInput">Часови сон</label>
+                    <span id="sleepValue" class="field-value">7.5ч</span>
+                </div>
+                <input type="range" id="sleepInput" min="3" max="11" step="0.5" value="7.5">
+            </div>
+
+            <div class="field">
+                <div class="field-header">
+                    <label for="screenInput">Екран по 21 часот</label>
+                    <span id="screenValue" class="field-value">1.5ч</span>
+                </div>
+                <input type="range" id="screenInput" min="0" max="6" step="0.5" value="1.5">
+            </div>
+
+            <div class="field">
+                <label>Расположение денес</label>
+                <div class="mood-row">
+                    <button class="mood-btn" type="button" data-score="1">😞</button>
+                    <button class="mood-btn" type="button" data-score="2">😕</button>
+                    <button class="mood-btn active" type="button" data-score="3">🙂</button>
+                    <button class="mood-btn" type="button" data-score="4">😊</button>
+                    <button class="mood-btn" type="button" data-score="5">🤩</button>
+                </div>
+            </div>
+
+            <button class="primary" type="button">Зачувај го денешниот ден</button>
+        </div>
+
+        <div class="week-overview">
+            <span class="eyebrow">Оваа недела</span>
+            <h3>Твојата историја</h3>
+
+                <p id="weekInsight" class="week-insight">Пресметуваме...</p>
+
+
+            <div class="week-grid">
+                <div class="day-card" data-day="1">
+                    <span class="day-label">Пон</span>
+                    <span class="day-mood">😕</span>
+                    <span class="day-sleep">6.5ч</span>
+                </div>
+                <div class="day-card" data-day="2">
+                    <span class="day-label">Вто</span>
+                    <span class="day-mood">🙂</span>
+                    <span class="day-sleep">7ч</span>
+                </div>
+                <div class="day-card" data-day="3">
+                    <span class="day-label">Сре</span>
+                    <span class="day-mood">😕</span>
+                    <span class="day-sleep">6ч</span>
+                </div>
+                <div class="day-card" data-day="4">
+                    <span class="day-label">Чет</span>
+                    <span class="day-mood">🙂</span>
+                    <span class="day-sleep">7.5ч</span>
+                </div>
+                <div class="day-card" data-day="5">
+                    <span class="day-label">Пет</span>
+                    <span class="day-mood">😊</span>
+                    <span class="day-sleep">8ч</span>
+                </div>
+                <div class="day-card" data-day="6">
+                    <span class="day-label">Саб</span>
+                    <span class="day-mood">😊</span>
+                    <span class="day-sleep">9ч</span>
+                </div>
+                <div class="day-card" data-day="0">
+                    <span class="day-label">Нед</span>
+                    <span class="day-mood">🙂</span>
+                    <span class="day-sleep">7.5ч</span>
+                </div>
+            </div>
+            <div class="week-progress">
+                <div class="progress-header">
+                    <span>Внесени денови</span>
+                    <span id="progressCount">0/7</span>
+                </div>
+                <div class="progress-track">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+            </div>
+            <div class="week-tip">
+                💡 <strong>Совет за оваа недела:</strong> Обиди се да внесуваш податоци секој ден во исто време — на пример веднаш пред спиење — за да добиеш попрецизна слика за твоите навики.
+            </div>
+        </div>
+
+    </section>
+
+    <section class="tips-section">
+    <span class="eyebrow">Совети</span>
+    <h2>Мали чекори, поголема разлика</h2>
+
+    <div class="tips-grid">
+
+        <div class="tip">
+            <span class="tip-icon">🌙</span>
+            <h3>Воведи "екран-стоп"</h3>
+            <p>Обиди се телефонот да остане надвор од спалната соба 30 минути пред спиење.</p>
+        </div>
+
+        <div class="tip">
+            <span class="tip-icon">⏰</span>
+            <h3>Фиксно време за спиење</h3>
+            <p>Тинејџерите имаат потреба од околу 8–10 часа сон. Редовно време за легнување го олеснува будењето.</p>
+        </div>
+
+        <div class="tip">
+            <span class="tip-icon">💬</span>
+            <h3>Замени scroll со разговор</h3>
+            <p>Кратко вечерно дружење наместо последно прелистување на мрежите го намалува стресот пред спиење.</p>
+        </div>
+
+    </div>
+    </section>
+
+
+</main>
+
+<footer>
+    <p class="footer-title">Луна — дигитален прототип инспириран од HBSC студијата</p>
+    <p class="footer-sub">Прототип за предметот Психологија на училишна возраст · податоците во оваа верзија се демонстративни</p>
+</footer>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
